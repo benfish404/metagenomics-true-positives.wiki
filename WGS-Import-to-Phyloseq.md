@@ -96,3 +96,11 @@ SAM<-sample_data(sam)
 mpa_bacteria<-phyloseq(OTU,TAX,SAM)
 mpa_bacteria<-prune_taxa(taxa_sums(mpa_data)>=100, mpa_data)
 ```
+
+## Rarefy data
+
+```
+set.seed(711)
+mpa_bacteria<-rarefy_even_depth(mpa_bacteria, rngseed = FALSE, sample.size = 600, trimOTUs = TRUE)
+```
+
