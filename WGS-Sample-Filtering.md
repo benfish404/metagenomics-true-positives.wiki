@@ -1,8 +1,13 @@
 # Required Packages
 
+* samtools
+* bbmap
+* kneaddata and/or bowtie2
 
 
-# Prepare folders
+# Method
+
+## Prepare folders
 
 ```
 mkdir sam_files
@@ -10,8 +15,6 @@ mkdir bbmap_reformat
 mkdir bbmap_repair
 mkdir kneaddata #or mkdir bowtie2
 mkdir kneaddata_cat_reads #or bowtie_cat_reads
-mkdir kraken2
-mkdir bracken
 
 ```
 
