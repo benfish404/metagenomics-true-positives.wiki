@@ -33,7 +33,7 @@ requires a metadata file corresponding to `.mpa` filenames.
 ```
 ##POG Lung
 #import the trimmed output files that have abundance estimates
-path<-"/bigpool/benfish/POG/subsets/lung/metaphlan_out_2_trim"
+path<-"~/metaphlan_out_species"
 files<-list.files(path)
 
 #files<-head(files)
